@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manual da marca eixos</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="hifi.css">
+
+  <!-- Recursos referenciados como strings em JS (template literals em sections.js / sections-pos.js).
+       O bundler não os descobre sozinho; declaramos aqui para que sejam embutidos em window.__resources. -->
+  <meta name="ext-resource-dependency" content="assets/logos/eixos-azul.png" data-resource-id="logoEixosAzul" />
+  <meta name="ext-resource-dependency" content="assets/logos/eixos-principal-branco.svg" data-resource-id="logoPrincipalBranco" />
+  <meta name="ext-resource-dependency" content="assets/logos/agencia-eixos-azul.png" data-resource-id="logoAgenciaAzul" />
+  <meta name="ext-resource-dependency" content="assets/logos/eixos-pro-preto.png" data-resource-id="logoProPreto" />
+  <meta name="ext-resource-dependency" content="assets/logos/simbolo-azul.png" data-resource-id="logoSimboloAzul" />
+  <meta name="ext-resource-dependency" content="assets/logos/parenteses-dir-roxo.svg" data-resource-id="parenDirRoxo" />
+  <meta name="ext-resource-dependency" content="assets/logos/parenteses-esq-roxo.svg" data-resource-id="parenEsqRoxo" />
+  <meta name="ext-resource-dependency" content="assets/grid/grid-1.svg" data-resource-id="grid1" />
+  <meta name="ext-resource-dependency" content="assets/events/card-linkedin.png" data-resource-id="evCardLinkedin" />
+  <meta name="ext-resource-dependency" content="assets/events/gasweek-azul.png" data-resource-id="evGasweekAzul" />
+  <meta name="ext-resource-dependency" content="assets/events/gasweek-vermelho.png" data-resource-id="evGasweekVermelho" />
+  <meta name="ext-resource-dependency" content="assets/events/banner-4.png" data-resource-id="evBanner4" />
+  <meta name="ext-resource-dependency" content="assets/events/banner-8.png" data-resource-id="evBanner8" />
+  <meta name="ext-resource-dependency" content="assets/events/banner-11.png" data-resource-id="evBanner11" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="mark">e</div>
+        <div class="wm">eixos<small>brand manual</small></div>
+      </div>
+      <div class="search">
+        <span class="mag"></span>
+        <input id="searchInput" type="text" placeholder="Buscar no manual…" aria-label="Buscar">
+      </div>
+      <nav class="nav" id="nav"></nav>
+      <div class="side-foot">
+        Brandbook + Identidade visual<br>
+        Motora · Branding e Design
+      </div>
+    </aside>
+
+    <main class="main" data-screen-label="manual">
+      <div class="crumb" id="crumb"></div><img class="crumb-simbolo" src="assets/logos/simbolo-azul.png" alt="" aria-hidden="true">
+      <h1 class="page-title" id="pageTitle"></h1>
+      <p class="page-sub" id="pageSub"></p>
+      <div id="panels"></div>
+    </main>
+  </div>
+
+  <div id="tweaks-root"></div>
+
+  <!-- Splash/fallback do bundle standalone -->
+  <template id="__bundler_thumbnail" data-bg-color="#00306E">
+    <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+      <rect width="1200" height="800" fill="#00306E"/>
+      <g fill="#ffffff" transform="translate(600 400) scale(0.55) translate(-1138.48 -614.745)">
+        <path d="m1892.03,617.49c0,99-67.93,195-132.92,218l-.5-1c38-71,56-141,56-217s-17.5-142-56-213l.5-1c65,23,132.92,117,132.92,214Z"></path>
+        <path d="m482.83,403.49l.5,1c-38.5,71-56,138.5-56,213,0,76,18,146,56,217l-.5,1c-65-23-132.92-119-132.92-218,0-97,67.93-191,132.92-214Z"></path>
+        <path d="m582.35,644.18c6.89,32.73,42.41,53.98,82.61,53.98,35.6,0,65.77-8.67,95-19.67v67.91c-25,12.09-62,22.4-99,22.4-84.99,0-156.71-52.3-156.71-149.3,0-83.84,60.3-148.73,142.99-148.73s133.8,62.02,133.8,136.1c0,12.06-2.3,28.14-4.59,37.33h-194.09Zm-3.39-38.69h129c2-29-13.59-69.84-61.3-69.84s-66.7,40.84-67.7,69.84Z"></path>
+        <path d="m905.62,762.47h-78.1v-285.97h78.1v285.97Z"></path>
+        <path d="m1022.8,762.49h-90.73l102.18-148-94.18-137.99h90.73l51.11,79.41,50.53-79.41h91.31l-93.6,137.99,100.6,148h-91.31l-57.53-90-59.11,90Z"></path>
+        <path d="m1371.2,470.76c83.84,0,148.73,64.89,148.73,148.73s-64.89,149.3-148.73,149.3-148.73-65.46-148.73-149.3,64.89-148.73,148.73-148.73Zm0,221.66c40.2,0,68.91-33.31,68.91-72.93s-28.71-72.36-68.91-72.36-69.49,32.73-69.49,72.36,29.86,72.93,69.49,72.93Z"></path>
+        <path d="m1716.36,557.47c-17.8-10.91-43.07-18.95-62.59-18.95s-28.14,9.76-28.14,20.67c0,9.19,5.74,13.78,16.65,20.67l41.35,24.12c34.45,20.67,47.09,47.66,47.09,77.52,0,49.38-36.75,87.28-105.09,87.28-25.84,0-54.55-5.74-74.65-14.36v-78.1c13.21,11.49,45.94,25.27,68.91,25.27,20.1,0,29.86-9.19,29.86-21.25,0-9.19-5.17-16.65-18.95-24.69l-44.79-25.84c-29.86-17.23-41.34-45.37-41.34-73.5,0-50.53,39.05-85.56,106.23-85.56,21.25,0,47.09,4.02,65.46,9.76v76.95Z"></path>
+      </g>
+    </svg>
+  </template>
+
+  <!-- Reescreve src de imagens injetadas via JS para os blobs embutidos (window.__resources),
+       mapeando pelo caminho original declarado nas meta tags ext-resource-dependency.
+       Em modo dev (sem __resources) é inofensivo: mantém os caminhos relativos originais. -->
+  <script>
+  (function () {
+    function buildMap() {
+      var R = window.__resources;
+      if (!R) return null;
+      var map = {};
+      document.querySelectorAll('meta[name="ext-resource-dependency"]').forEach(function (m) {
+        var path = m.getAttribute('content');
+        var id = m.getAttribute('data-resource-id');
+        if (path && id && R[id]) map[path] = R[id];
+      });
+      return map;
+    }
+    function resolve(map, src) {
+      if (!src) return null;
+      var paths = Object.keys(map);
+      for (var i = 0; i < paths.length; i++) {
+        if (src === paths[i] || src.indexOf(paths[i]) !== -1) return map[paths[i]];
+      }
+      return null;
+    }
+    function rewrite(root) {
+      var map = buildMap();
+      if (!map) return; // ambiente não-empacotado (dev): mantém caminhos originais
+      var imgs = root.querySelectorAll ? root.querySelectorAll('img[src]') : [];
+      imgs.forEach(function (img) {
+        var blob = resolve(map, img.getAttribute('src'));
+        if (blob && img.src !== blob) img.src = blob;
+      });
+      if (root.tagName === 'IMG') {
+        var b = resolve(map, root.getAttribute('src'));
+        if (b) root.src = b;
+      }
+    }
+    function rewriteAll() { rewrite(document); }
+    // Os painéis são montados de forma síncrona por app.js antes do load,
+    // então uma única passada cobre todas as imagens. Sem MutationObserver
+    // persistente (evita qualquer risco de laço / página sem resposta).
+    document.addEventListener('DOMContentLoaded', rewriteAll);
+    window.addEventListener('load', rewriteAll);
+  })();
+  </script>
+
+  <script src="wf-lib.js"></script>
+  <script src="sections-pos.js"></script>
+  <script src="sections.js"></script>
+  <script src="app.js"></script>
+  <script src="hifi.js"></script>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script type="text/babel" src="tweaks-panel.jsx"></script>
+  <script type="text/babel" src="app-tweaks.jsx"></script>
+</body>
+</html>
